@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Counter</title>
+</head>
+<body>
+
+  <h1>daily tasker</h1>
+
+  <h2 id="taskscount">0</h2>
+
+  
+
+
+   <div id="signup-form">
+    <label>task name</label>
+
+    <input type="text" id="name" required>
+
+    <br><br>
+
+    <label for="type">Choose a type</label>
+    <select name="type" id="type">
+          <option value="normal">normal</option>
+          <option value="urgent">urgent</option>
+          <option value="critical">critical</option>
+    </select>
+    <br><br>
+
+    <input type="datetime-local" id="date">
+
+    <br><br>
+
+    <input type="text" id="note" >
+
+    <button  id="submit">Submit</button>
+   </div>
+
+   <br><br>
+
+   <h3>Tasks</h3>
+   <ul id="task-list"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
